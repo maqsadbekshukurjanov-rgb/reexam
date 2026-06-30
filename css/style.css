@@ -140,7 +140,7 @@ header{
 
 .meat-h1{
     transform: translate(-400px);
-    padding-top: 40px;
+    padding-top: 100px;
     position: relative;
     z-index: 1;
 }
@@ -148,7 +148,7 @@ header{
 .box-p{
     transform: translate(700px);
     color: gray;
-    margin-top: -100px;
+    margin-top: 5px;
 }
 
 .color{
@@ -276,19 +276,19 @@ header{
     
 }
 
-.text{
+.text2{
     text-align: center;
     margin-top: 50px;
 }
 
-.text span {
+.text2 span {
     color:#F8BA12;
     font-size: 18px;
 }
-.text h2{
+.text2 h2{
     font-size: 32px;
 }
-.text p {
+.text2 p {
     color: #949BB6;
 }
 
@@ -456,6 +456,16 @@ header{
         }
     }
 
+
+    .text{
+        position: relative;
+        right: 400px;
+    }
+
+    .text2{
+        transform: translate(500px);
+    }
+
     .text-div{
         transform: translate(500px);
     }
@@ -525,6 +535,17 @@ header{
 
     .card-meat{
         transform: translate(250px);
+    }
+    .span-div{
+        position: relative;
+        left: 400px;
+    }
+
+    .faq{
+        transform: translate(500px);
+    }
+    .footer{
+        transform: translate(500px);
     }
 }
 
