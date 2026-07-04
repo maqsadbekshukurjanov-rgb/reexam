@@ -138,8 +138,6 @@ header{
     
 }
 
-
-
 .footer-col {
     float: left;
     width: 22%;
@@ -210,4 +208,45 @@ header{
 .copyright {
     font-size: 14px;
     color: #000000;
+}
+
+
+
+@media(max-width: 768px){
+    .sub-header{
+        transform: translate(300px);
+    }
+    .section4{
+        display: grid;
+        grid-template-columns: 1fr 1fr ;  
+        gap: 40px;
+        transform: translate(200px);
+    }
+    .section-img{
+        width: 500px;
+        height: 500px;
+    }
+    .section{
+        width: 1300px;
+        transform: translate(70px);
+    }
+    .card1-p{
+        font-size: 30px;
+    }
+    .hero-h2{
+        font-size: 50px;
+    }
+    .lorem-span{
+        font-size: 20px
+    }
+    .card1-btn{
+        padding: 20px 50px;
+    }
+    .box1{
+        transform: translate(500px);
+    }
+    .footer{
+        transform: translate(100px);
+        width: 1300px;
+    }
 }

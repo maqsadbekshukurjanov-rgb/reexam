@@ -346,21 +346,33 @@ header{
     justify-content:space-between;
     align-items:center;
     padding:20px;
-    cursor:pointer;
 }
 
 .question span{
     font-size:20px;
 }
 
-.answer{
-    display:none;
-    padding:20px;
-    border-top:1px solid #ddd;
+.answer {
+    display: none;
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+    border-top: 1px solid #ddd;
 }
 
-.item.active .answer{
-    display:block;}
+.answer p {
+    border: 2px solid gray;
+    border-radius: 5px;
+    padding: 0px 20px 30px;
+    text-align: center;
+}
+/* .item.active .answer{
+    display:block;} */
+
+
+    .answer{
+        display: none;
+    }
 
 
 .footer-col {
@@ -369,9 +381,7 @@ header{
     margin-right: 4%;
 }
 
-.footer-col:last-child {
-    margin-right: 0; 
-}
+
 
 .footer-brand {
      width: 28%;
